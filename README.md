@@ -13,7 +13,8 @@ All instructions can be found at [INSTALL.md](./INSTALL.md).
 This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/foobar/graphs/contributors).
 
 | [![Jack Gaskins](https://github.com/j4ck4L0up3.png?size=100)](https://github.com/j4ck4L0up3) |
-| [Jack Gaskins](https://github.com/j4ck4L0up3) |
+| -------------------------------------------------------------------------------------------- |
+| [Jack Gaskins](https://github.com/j4ck4L0up3)                                                |
 
 ## Community
 
