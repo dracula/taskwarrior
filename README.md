@@ -6,11 +6,11 @@
 
 ## Install
 
-All instructions can be found at [INSTALL.md](./INSTALL.md).
+All instructions can be found at [draculatheme.com/taskwarrior](https://draculatheme.com/taskwarrior).
 
 ## Team
 
-This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/foobar/graphs/contributors).
+This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/taskwarrior/graphs/contributors).
 
 | [![Jack Gaskins](https://github.com/j4ck4L0up3.png?size=100)](https://github.com/j4ck4L0up3) |
 | -------------------------------------------------------------------------------------------- |
